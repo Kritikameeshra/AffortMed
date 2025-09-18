@@ -313,6 +313,7 @@ This project is developed for AFFORDMED's campus hiring evaluation.
 ## 👩‍💻 Author
 
 Developed by: **Kritika Kumari Mishra**  
-Role: Full Stack Developer (Evaluation Project)  
-Contact: Add your email/LinkedIn here if you wish.
+Role: Full Stack Developer   
+Contact: https://www.linkedin.com/in/kritika-kumari-mishra-3471a0256/
+
 
