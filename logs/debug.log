@@ -1,0 +1,18 @@
+{"timestamp":"2025-09-18T06:20:02.905Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"arastu","isValid":true}}
+{"timestamp":"2025-09-18T06:20:02.908Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"arastu","isUnique":true}}
+{"timestamp":"2025-09-18T06:28:39.621Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika1","isValid":true}}
+{"timestamp":"2025-09-18T06:28:39.623Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika1","isUnique":true}}
+{"timestamp":"2025-09-18T06:30:30.811Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"hahh","isValid":true}}
+{"timestamp":"2025-09-18T06:30:30.813Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"hahh","isUnique":true}}
+{"timestamp":"2025-09-18T07:01:11.312Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika123","isValid":true}}
+{"timestamp":"2025-09-18T07:01:11.313Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika123","isUnique":true}}
+{"timestamp":"2025-09-18T07:01:19.523Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika123","isValid":true}}
+{"timestamp":"2025-09-18T07:01:19.524Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika123","isUnique":false}}
+{"timestamp":"2025-09-18T07:01:21.792Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika123","isValid":true}}
+{"timestamp":"2025-09-18T07:01:21.793Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika123","isUnique":false}}
+{"timestamp":"2025-09-18T07:01:26.810Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika124","isValid":true}}
+{"timestamp":"2025-09-18T07:01:26.811Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika124","isUnique":true}}
+{"timestamp":"2025-09-18T07:01:40.325Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika124","isValid":true}}
+{"timestamp":"2025-09-18T07:01:40.325Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika124","isUnique":false}}
+{"timestamp":"2025-09-18T07:01:45.455Z","level":"DEBUG","message":"Shortcode validation","metadata":{"shortcode":"kritika127","isValid":true}}
+{"timestamp":"2025-09-18T07:01:45.457Z","level":"DEBUG","message":"Shortcode uniqueness check","metadata":{"shortcode":"kritika127","isUnique":true}}
